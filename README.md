@@ -1,8 +1,8 @@
 # Lucas J. Cooke
 
-MIS student at Temple's Fox School of Business. This repo is the source for my site:
+MIS student at Temple's Fox School of Business. Graduating May 2027.
 
-**[lucascooke.site](https://lucascooke.site)**
+This repo is the source for [lucascooke.site](https://lucascooke.site).
 
 <p align="center">
   <a href="https://lucascooke.site">
@@ -13,59 +13,50 @@ MIS student at Temple's Fox School of Business. This repo is the source for my s
 <p align="center">
   <a href="https://lucascooke.site">lucascooke.site</a>
   ·
-  <a href="./assets/resume/Lucas-J-Cooke-Resume.pdf">Résumé PDF</a>
+  <a href="./assets/resume/Lucas_J_Cooke_Resume.pdf">Résumé PDF</a>
   ·
   <a href="https://www.linkedin.com/in/lucas-cooke">LinkedIn</a>
   ·
   <a href="https://diduno.org">Diduno</a>
 </p>
 
-BBA · Management Information Systems · May 2027
-
-Looking for MIS internships and entry-level roles in the Philly, Wilmington, and New York areas.
+I'm looking for an internship, apprenticeship, rotational program, or entry-level role as a Business Analyst, Systems Analyst, IT Analyst, IT Support, IT Consultant, or Systems Administrator. Healthcare, finance, consulting, or tech.
 
 ---
 
 ## About
 
-I'm an MIS major at Temple Fox. I want roles where I work the business problem and the system behind it: analyst, systems admin, IT support, implementation, consulting, healthcare IT.
+Two full-time summers at RSM Diagnostics Lab in Wilmington, a HIPAA and CLIA lab. First as Systems Administrator Intern on LIMS/KOLIMS. Then as Partner Relations Coordinator and Account Manager, where I wrote the partner onboarding process, handled accounts, and built the company site.
 
-At RSM Diagnostics Lab in Wilmington (HIPAA and CLIA) I started as a Systems Administrator Intern on LIMS/KOLIMS. Came back full-time as Partner Relations Coordinator and Account Manager. Built partner onboarding, handled accounts, shipped [rsmdiagnosticslab.com](https://rsmdiagnosticslab.com), and wrote Google Apps Script for shipping and account ops.
+Before Temple I studied finance at West Chester. Dean's List, Fall 2024.
 
-On my own time I build [Diduno](https://diduno.org) for Temple students. Before Fox I studied finance at West Chester (Dean's List, Fall 2024) and transferred into MIS in Fall 2025.
+On my own time I built [Diduno](https://diduno.org) for Temple students, and [Convert MD](https://github.com/Lukee-bit/convertmd), a Python tool that turns course files into Markdown.
 
 ## Work
 
 **Partner Relations Coordinator and Account Manager** · RSM Diagnostics Lab · May 2026 – Aug 2026
 
-- Managed partner accounts for a HIPAA/CLIA diagnostics lab
-- Outreach and sales support for new and existing accounts
-- Designed and shipped the company website (forms + Document Center)
-- Wrote onboarding for new partner practices (no process existed before)
-- Google Apps Script automations for shipping, receiving, logistics, and account ops
+- Wrote onboarding for new partner accounts, practices, and facilities
+- Primary contact on partner accounts, and still take calls when something's off
+- Built the 10-page site, document center, and three forms
+- Apps Script for shipping, receiving, specimens, and account work
 
 **Systems Administrator Intern** · RSM Diagnostics Lab · May 2025 – Aug 2025
 
-- Day-to-day LIMS/KOLIMS administration
-- Patient, lab, and financial records
+- LIMS records for patients, lab work, and billing
 - KOLIMS accounts and permissions under HIPAA and CLIA
-- SOPs, spreadsheets, and tracking the team used daily
-
-Earlier roles: Movie Tavern, Walmart, The Deck Hand (Chester County).
+- IT procedures, SOPs, spreadsheets, and databases the team used daily
 
 ## Projects
 
-**[Diduno](https://diduno.org)** · Founder / builder · Oct 2026 – present
+**[Diduno](https://diduno.org)** · Oct 2026 – present  
+Live Temple student app. Campus map, events, forum, .edu perks, Microsoft school sign-in. Next.js, TypeScript, Postgres. [Source](https://github.com/Lukee-bit/diduno).
 
-Student product for Temple: .edu perks, campus map, live finds, events, forum, Microsoft school sign-in. Next.js, TypeScript, Postgres. About 50 of my commits are in the app.
+**[Convert MD](https://github.com/Lukee-bit/convertmd)** · Nov 2026  
+Python converter with a local web UI. PDFs, Word, PowerPoint, and Excel into Markdown.
 
-**[RSM Diagnostics Lab website](https://www.rsmdiagnosticslab.com)** · Jun 2026 – Aug 2026
-
-Company site, forms, and Document Center materials.
-
-**Lab ops automations** · 2025 – 2026
-
-Apps Script for shipping, receiving, logistics, specimen coordination, and account admin.
+**[RSM Diagnostics Lab website](https://www.rsmdiagnosticslab.com)** · Jun 2026 – Aug 2026  
+Public site, forms, and Document Center materials.
 
 ## School
 
@@ -73,11 +64,11 @@ Apps Script for shipping, receiving, logistics, specimen coordination, and accou
 BBA, Management Information Systems
 
 **West Chester University** · Aug 2023 – May 2025  
-Finance coursework before transferring. Dean's List, Fall 2024.
+Finance coursework, then transferred. Dean's List, Fall 2024.
 
 ## Contact
 
-- Email: [l.jcooke@icloud.com](mailto:l.jcooke@icloud.com)
+- Email: [lucas.cooke@temple.edu](mailto:lucas.cooke@temple.edu)
 - Site: [lucascooke.site](https://lucascooke.site)
 - LinkedIn: [linkedin.com/in/lucas-cooke](https://www.linkedin.com/in/lucas-cooke)
 - MIS ePortfolio: [community.mis.temple.edu/lcooke](https://community.mis.temple.edu/lcooke)
